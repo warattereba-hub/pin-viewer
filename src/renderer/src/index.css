@@ -1,0 +1,68 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; background: transparent; height: 100%; }
+#root { height: 100%; }
+
+/* Markdown レンダリング — ダークテーマ */
+.md { font-size: 13px; line-height: 1.7; color: #f0f0f0; }
+.md > * { margin: 0; }
+.md > * + * { margin-top: 0.7em; }
+
+.md h1, .md h2, .md h3, .md h4 {
+  font-weight: 700; line-height: 1.3; color: #ffffff;
+}
+.md h1 { font-size: 1.35em; }
+.md h2 { font-size: 1.15em; border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 0.25em; }
+.md h3 { font-size: 1.0em; }
+.md h4 { font-size: 0.9em; color: rgba(255,255,255,0.8); }
+
+.md ul, .md ol { padding-left: 1.4em; }
+.md li + .md li { margin-top: 0.2em; }
+
+.md code {
+  font-family: 'SF Mono', Menlo, monospace;
+  font-size: 0.85em;
+  background: rgba(255,255,255,0.12);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+  color: #93c5fd;
+}
+.md pre {
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 10px 12px;
+  overflow-x: auto;
+}
+.md pre code {
+  background: none;
+  padding: 0;
+  color: #e2e8f0;
+  font-size: 0.82em;
+}
+
+.md blockquote {
+  border-left: 3px solid rgba(255,255,255,0.3);
+  margin: 0;
+  padding: 0.1em 0.8em;
+  color: rgba(255,255,255,0.65);
+}
+
+.md a { color: #60a5fa; text-decoration: none; }
+.md a:hover { text-decoration: underline; }
+
+.md hr { border: none; border-top: 1px solid rgba(255,255,255,0.15); }
+
+.md table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+.md th, .md td { border: 1px solid rgba(255,255,255,0.15); padding: 4px 10px; }
+.md th { background: rgba(255,255,255,0.08); font-weight: 600; }
+.md tr:nth-child(even) td { background: rgba(255,255,255,0.04); }
+
+.md strong { font-weight: 700; color: #ffffff; }
+.md em { color: rgba(255,255,255,0.85); }
+
+/* タブスクロール領域のスクロールバー非表示 */
+div::-webkit-scrollbar { display: none; }
+
+/* KaTeX ダークテーマ上書き */
+.katex { color: #f0f0f0; }
+.katex-display { overflow-x: auto; margin: 0.6em 0; }
